@@ -1,0 +1,613 @@
+.page {
+    background: #040b0b;
+    color: #ffffff;
+    overflow: hidden;
+  }
+  
+  .heroSection {
+    position: relative;
+    padding-bottom: 40px;
+    background:
+      linear-gradient(180deg, rgba(4, 11, 11, 0.6) 0%, rgba(4, 11, 11, 0.9) 100%),
+      #040b0b;
+    overflow: hidden;
+  }
+  
+  .heroGlowLeft,
+  .heroGlowRight,
+  .catalogGlowLeft,
+  .catalogGlowBottom {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    pointer-events: none;
+  }
+  
+  .heroGlowLeft {
+    width: 320px;
+    height: 320px;
+    top: 10px;
+    left: 20px;
+    background: rgba(217, 120, 172, 0.22);
+  }
+  
+  .heroGlowRight {
+    width: 320px;
+    height: 320px;
+    right: 60px;
+    background: rgba(217, 120, 172, 0.18);
+  }
+  
+  .leftDecor,
+  .rightDecor {
+    position: absolute;
+    z-index: 1;
+    width: 760px;
+    height: auto;
+    pointer-events: none;
+    user-select: none;
+    opacity: 0.95;
+  }
+  
+  .leftDecor {
+    top: 0;
+    left: -150px;
+  }
+  
+  .rightDecor {
+    top: 150px;
+    right: -150px;
+    transform: rotate(180deg);
+  }
+  
+  .heroContent {
+    position: relative;
+    z-index: 3;
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 18px 0 70px;
+  }
+  
+  .breadcrumbs {
+    margin-top: 18px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  
+  .heroCard {
+    margin-top: 30px;
+    width: min(860px, calc(100% - 260px));
+    min-height: 310px;
+    padding: 42px 48px 36px;
+    border-radius: 22px;
+    background: rgba(7, 17, 17, 0.38);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  
+  .title {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+    font-weight: 300;
+    font-size: clamp(62px, 8vw, 92px);
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  
+  .title span:last-child {
+    margin-left: 150px;
+  }
+  
+  .heroText {
+    margin: 26px 0 0;
+    max-width: 360px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.88);
+  }
+  
+  .tags {
+    margin-top: 34px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 720px;
+  }
+  
+  .tag {
+    min-height: 38px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    background: transparent;
+    color: #ffffff;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  
+  .sidePanel {
+    position: absolute;
+    top: 170px;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  
+  .socials {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px 8px;
+    border-radius: 14px;
+    background: rgba(0, 0, 0, 0.24);
+    backdrop-filter: blur(8px);
+  }
+  
+  .socials a {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #43ffd2;
+    color: #040b0b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 11px;
+    text-decoration: none;
+  }
+  
+  .phone {
+    color: #43ffd2;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  
+  .callButton {
+    border: none;
+    background: transparent;
+    color: #43ffd2;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  
+.cartButton {
+    position: relative;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(4, 11, 11, 0.4);
+    color: #ffffff;
+    cursor: pointer;
+    transition: transform 0.32s ease;
+  }
+
+  .cartButtonShifted {
+    transform: translateX(-332px);
+  }
+
+  .cartCount {
+    position: absolute;
+    top: -6px;
+    right: -2px;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background: #43ffd2;
+    color: #040b0b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1;
+  }
+  
+  .catalogSection {
+    position: relative;
+    padding: 34px 0 120px;
+    background:
+      radial-gradient(circle at 14% 82%, rgba(67, 255, 210, 0.2), transparent 22%),
+      radial-gradient(circle at 90% 88%, rgba(217, 120, 172, 0.2), transparent 20%),
+      #040b0b;
+  }
+  
+  .catalogGlowLeft {
+    width: 360px;
+    height: 360px;
+    left: -60px;
+    bottom: 90px;
+    background: rgba(67, 255, 210, 0.2);
+  }
+  
+  .catalogGlowBottom {
+    width: 380px;
+    height: 380px;
+    right: 40px;
+    bottom: 0;
+    background: rgba(217, 120, 172, 0.18);
+  }
+  
+  .catalogContainer {
+    position: relative;
+    z-index: 2;
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 28px;
+  }
+  
+  .filters {
+    position: sticky;
+    top: 24px;
+    align-self: start;
+    padding: 28px 18px 20px;
+    border-radius: 16px;
+    background: rgba(10, 18, 18, 0.46);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+  }
+  
+  .filterGroup + .filterGroup,
+  .priceBlock {
+    margin-top: 28px;
+  }
+  
+  .filterTitle {
+    margin: 0 0 14px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: #43ffd2;
+  }
+  
+  .filterOptions {
+    display: grid;
+    gap: 10px;
+  }
+  
+  .checkboxRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.88);
+  }
+  
+  .checkboxRow input {
+    accent-color: #43ffd2;
+  }
+  
+  .priceLine {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, #43ffd2 0%, rgba(67, 255, 210, 0.2) 100%);
+  }
+  
+  .priceRange {
+    margin: 10px 0 0;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.72);
+  }
+  
+  .resetButton {
+    margin-top: 28px;
+    width: 100%;
+    min-height: 48px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: transparent;
+    color: #ffffff;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  
+  .productsBlock {
+    min-width: 0;
+  }
+  
+  .sortRow {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 18px;
+  }
+  
+  .sortButton {
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.72);
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  
+  .productsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 250px));
+    justify-content: space-between;
+    align-items: start;
+    gap: 30px 18px;
+  }
+  
+  .productCard {
+    position: relative;
+    width: 100%;
+  }
+
+  .productTitleLink {
+    display: inline-block;
+  }
+  
+  .productImageWrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.78 / 1;
+    overflow: hidden;
+  }
+  
+  .productImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    background: #101010;
+  }
+  
+  .badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #040b0b;
+  }
+  
+  .badgeSale {
+    background: #43c86d;
+  }
+  
+  .badgeNew {
+    background: #d978ac;
+  }
+  
+  .productInfo {
+    padding-top: 14px;
+  }
+  
+  .productTitle {
+    margin: 0;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 22px;
+    line-height: 1.12;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  
+  .priceRow {
+    margin-top: 12px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .productPrice {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  
+  .oldPrice {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.44);
+    text-decoration: line-through;
+  }
+  
+  .addToCartButton {
+    margin-top: 16px;
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    background: transparent;
+    color: #ffffff;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+      border-color var(--transition-fast),
+      color var(--transition-fast),
+      background var(--transition-fast);
+  }
+  
+  .addToCartButton:hover {
+    border-color: #43ffd2;
+    background: #43ffd2;
+    color: #040b0b;
+  }
+  
+  .scrollTopButton {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    z-index: 50;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(58, 17, 48, 0.82);
+    color: #43ffd2;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .searchBox {
+  margin-top: 24px;
+  max-width: 420px;
+}
+
+.searchInput {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 18px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: #ffffff;
+  font-family: 'Oswald', Arial, sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.searchInput:focus {
+  border-color: #43ffd2;
+}
+
+.emptyState {
+  font-family: 'Oswald', Arial, sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+}
+  
+  @media (max-width: 1180px) {
+    .heroContent,
+    .catalogContainer {
+      width: min(1240px, calc(100% - 36px));
+    }
+  
+    .heroCard {
+      width: calc(100% - 220px);
+    }
+  
+    .productsGrid {
+      grid-template-columns: repeat(2, minmax(0, 260px));
+      justify-content: space-evenly;
+    }
+  }
+  
+  @media (max-width: 920px) {
+    .heroSection {
+      min-height: auto;
+      padding-bottom: 40px;
+    }
+  
+    .leftDecor,
+    .rightDecor,
+    .sidePanel {
+      display: none;
+    }
+  
+    .heroCard {
+      width: 100%;
+      padding: 28px 24px;
+    }
+  
+    .title span:last-child {
+      margin-left: 0;
+    }
+  
+    .catalogContainer {
+      grid-template-columns: 1fr;
+    }
+  
+    .filters {
+      position: relative;
+      top: auto;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .heroContent,
+    .catalogContainer {
+      width: calc(100% - 24px);
+    }
+  
+    .title {
+      font-size: clamp(46px, 12vw, 68px);
+    }
+  
+    .heroText {
+      font-size: 15px;
+    }
+  
+    .tags {
+      gap: 8px;
+    }
+  
+    .tag {
+      font-size: 11px;
+      padding: 8px 12px;
+    }
+  
+    .productsGrid {
+      grid-template-columns: 1fr;
+      justify-content: stretch;
+    }
+  
+    .productTitle {
+      font-size: 22px;
+    }
+  
+    .scrollTopButton {
+      right: 18px;
+      bottom: 18px;
+      width: 56px;
+      height: 56px;
+      font-size: 24px;
+    }
+  }

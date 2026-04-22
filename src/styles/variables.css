@@ -1,0 +1,15 @@
+:root {
+    --color-bg-primary: #040a0a;
+    --color-bg-secondary: #0b1f1f;
+    --color-bg-dark: #000000;
+  
+    --color-accent: #3fe0c5;
+    --color-accent-secondary: #7d2253;
+  
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #bfbfbf;
+  
+    --container-width: 1280px;
+    --border-radius: 16px;
+    --transition-fast: 0.2s ease;
+  }

@@ -1,0 +1,274 @@
+.footer {
+    background: #040b0b;
+    padding: 36px 0 44px;
+    border-top: 1px solid rgba(67, 255, 210, 0.12);
+  }
+  
+  .container {
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 240px 1fr 1fr 1fr 270px;
+    gap: 34px;
+    align-items: start;
+  }
+  
+  .brandColumn {
+    display: grid;
+    gap: 26px;
+  }
+  
+  .logo {
+    display: inline-flex;
+    width: 34px;
+    height: 64px;
+  }
+  
+  .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  
+  .requisitesBlock {
+    display: grid;
+    gap: 14px;
+  }
+  
+  .columnTitle {
+    margin: 0;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #43ffd2;
+  }
+  
+  .requisitesText {
+    margin: 0;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.82);
+  }
+  
+  .linksColumn {
+    display: grid;
+    gap: 14px;
+  }
+  
+  .linksList {
+    display: grid;
+    gap: 10px;
+  }
+  
+  .link {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.84);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+  }
+  
+  .link:hover {
+    color: #43ffd2;
+  }
+  
+  .infoColumn {
+    display: grid;
+  }
+  
+  .infoNav {
+    display: grid;
+    gap: 24px;
+    padding-top: 2px;
+  }
+  
+  .infoLink {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #43ffd2;
+    text-decoration: none;
+    transition: opacity var(--transition-fast);
+  }
+  
+  .infoLink:hover {
+    opacity: 0.8;
+  }
+  
+  .contactsColumn {
+    display: grid;
+    gap: 12px;
+  }
+  
+  .email,
+  .address,
+  .phone {
+    font-family: 'Oswald', Arial, sans-serif;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 0.06em;
+  }
+  
+  .email {
+    font-size: 22px;
+    line-height: 1.1;
+    color: #43ffd2;
+  }
+  
+  .address {
+    margin: 12px 0 0;
+    font-size: 32px;
+    line-height: 1.02;
+    color: #43ffd2;
+  }
+  
+  .phone {
+    margin-top: 12px;
+    font-size: 30px;
+    line-height: 1;
+    color: #43ffd2;
+  }
+  
+  .contactNote,
+  .schedule {
+    margin: 0;
+    display: grid;
+    gap: 4px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.35;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.74);
+  }
+  
+  .socials {
+    margin-top: 18px;
+    display: flex;
+    gap: 12px;
+  }
+  
+  .socialLink {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #43ffd2;
+    color: #040b0b;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition:
+      transform var(--transition-fast),
+      opacity var(--transition-fast);
+  }
+  
+  .socialLink:hover {
+    transform: translateY(-1px);
+    opacity: 0.92;
+  }
+  
+  @media (max-width: 1320px) {
+    .container {
+      grid-template-columns: 220px 1fr 1fr 1fr 240px;
+      gap: 24px;
+    }
+  
+    .infoLink,
+    .email {
+      font-size: 18px;
+    }
+  
+    .address {
+      font-size: 26px;
+    }
+  
+    .phone {
+      font-size: 24px;
+    }
+  
+    .columnTitle {
+      font-size: 18px;
+    }
+  }
+  
+  @media (max-width: 1080px) {
+    .container {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 36px 28px;
+    }
+  
+    .infoColumn {
+      order: 4;
+    }
+  
+    .contactsColumn {
+      order: 5;
+    }
+  }
+  
+  @media (max-width: 680px) {
+    .footer {
+      padding: 30px 0 36px;
+    }
+  
+    .container {
+      width: calc(100% - 24px);
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+  
+    .brandColumn,
+    .linksColumn,
+    .infoColumn,
+    .contactsColumn {
+      gap: 14px;
+    }
+  
+    .infoNav {
+      gap: 16px;
+    }
+  
+    .infoLink {
+      font-size: 18px;
+    }
+  
+    .email {
+      font-size: 18px;
+      word-break: break-word;
+    }
+  
+    .address {
+      font-size: 22px;
+    }
+  
+    .phone {
+      font-size: 22px;
+    }
+  
+    .requisitesText,
+    .link,
+    .contactNote,
+    .schedule {
+      font-size: 12px;
+    }
+  }

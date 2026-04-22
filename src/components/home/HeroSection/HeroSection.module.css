@@ -1,0 +1,383 @@
+.heroSection {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background: #040a0a;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.backgroundBase {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(4, 10, 10, 0.18) 0%, rgba(4, 10, 10, 0.52) 46%, rgba(4, 10, 10, 0.92) 100%),
+    #040a0a;
+  z-index: 0;
+}
+.catalogSection {
+  position: relative;
+  z-index: 10;
+  margin-top: -140px;
+}
+.backgroundGlow {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(circle at 8% 42%, rgba(67, 255, 210, 0.34), transparent 28%),
+    radial-gradient(circle at 82% 34%, rgba(125, 34, 83, 0.34), transparent 24%),
+    radial-gradient(circle at 68% 52%, rgba(217, 120, 172, 0.16), transparent 18%);
+  pointer-events: none;
+}
+
+.heroBody {
+  position: relative;
+  z-index: 5;
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.centerStage {
+  position: relative;
+  width: min(1440px, 100%);
+  min-height: calc(100vh - 96px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 34px;
+}
+
+.titleBack,
+.titleFront {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+  font-weight: 300;
+  font-size: clamp(88px, 13.9vw, 200px);
+  line-height: 1;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.titleBack {
+  top: 44px;
+  z-index: 2;
+}
+
+.titleFront {
+  top: 292px;
+  z-index: 6;
+}
+
+.imageWrap {
+  position: absolute;
+  left: 50%;
+  top: -150px;
+  transform: translateX(-50%);
+  width: 126vw;
+  height: 128vh;
+  z-index: 4;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.heroImage {
+  width: 126vw;
+  height: 128vh;
+  object-fit: cover;
+  object-position: center 6%;
+  filter: saturate(1.15) contrast(1.06) brightness(1.04);
+  user-select: none;
+}
+
+.content {
+  position: absolute;
+  top: 500px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 7;
+  width: min(700px, calc(100% - 32px));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 0;
+  max-width: 740px;
+  color: rgba(255, 255, 255, 0.94);
+  font-family: 'Oswald', Arial, sans-serif;
+  font-size: clamp(18px, 1.45vw, 24px);
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+}
+
+.ctaButton {
+  margin-top: 26px;
+  min-width: 255px;
+  min-height: 60px;
+  padding: 18px 34px;
+  border: none;
+  background: #43ffd2;
+  color: #040a0a;
+  font-family: 'Oswald', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast),
+    opacity var(--transition-fast);
+}
+
+.ctaButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 24px rgba(67, 255, 210, 0.3);
+}
+
+.sidePanel {
+  position: absolute;
+  right: 120px;
+  top: 180px;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+}
+
+.socials {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 10px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(10px);
+}
+
+.socials a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #43ffd2;
+  color: #040a0a;
+  font-family: 'Oswald', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+@media (max-width: 1280px) {
+  .titleBack {
+    top: 58px;
+  }
+
+  .titleFront {
+    top: 250px;
+  }
+
+  .imageWrap {
+    top: 52px;
+    width: 132vw;
+    height: 122vh;
+  }
+
+  .heroImage {
+    width: 132vw;
+    height: 122vh;
+  }
+
+  .content {
+    top: 448px;
+  }
+
+  .sidePanel {
+    right: 32px;
+    top: 190px;
+  }
+
+  .phone {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .centerStage {
+    min-height: calc(100vh - 84px);
+    padding-top: 20px;
+  }
+
+  .titleBack,
+  .titleFront {
+    font-size: clamp(72px, 13vw, 138px);
+    letter-spacing: 0.14em;
+  }
+
+  .titleBack {
+    top: 72px;
+  }
+
+  .titleFront {
+    top: 228px;
+  }
+
+  .imageWrap {
+    top: 74px;
+    width: 144vw;
+    height: 110vh;
+  }
+
+  .heroImage {
+    width: 144vw;
+    height: 110vh;
+    object-position: center 8%;
+  }
+
+  .content {
+    top: 404px;
+    width: min(620px, calc(100% - 40px));
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .ctaButton {
+    min-height: 56px;
+  }
+
+  .sidePanel {
+    right: 20px;
+    top: 170px;
+    gap: 18px;
+  }
+
+  .phone {
+    font-size: 18px;
+  }
+
+  .socials a {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 767px) {
+  .heroSection {
+    min-height: 100svh;
+  }
+
+  .centerStage {
+    min-height: calc(100svh - 76px);
+    padding-top: 10px;
+  }
+
+  .titleBack,
+  .titleFront {
+    font-size: clamp(56px, 18vw, 94px);
+    letter-spacing: 0.1em;
+    white-space: normal;
+    width: calc(100% - 24px);
+  }
+
+  .titleBack {
+    top: 90px;
+  }
+
+  .titleFront {
+    top: 188px;
+  }
+
+  .imageWrap {
+    top: 96px;
+    width: 170vw;
+    height: 96vh;
+  }
+
+  .heroImage {
+    width: 170vw;
+    height: 96vh;
+    object-position: center 10%;
+  }
+
+  .content {
+    top: 318px;
+    width: calc(100% - 32px);
+  }
+
+  .subtitle {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .ctaButton {
+    margin-top: 20px;
+    min-width: 220px;
+    min-height: 52px;
+    padding: 16px 24px;
+    font-size: 13px;
+  }
+
+  .sidePanel {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .titleBack {
+    top: 84px;
+  }
+
+  .titleFront {
+    top: 170px;
+  }
+
+  .imageWrap {
+    top: 88px;
+    width: 205vw;
+    height: 92vh;
+  }
+
+  .heroImage {
+    width: 205vw;
+    height: 92vh;
+    object-position: center 12%;
+  }
+
+  .content {
+    top: 292px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    max-width: 300px;
+  }
+
+  .ctaButton {
+    width: 100%;
+    min-width: 0;
+  }
+}

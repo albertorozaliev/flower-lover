@@ -1,0 +1,91 @@
+.card {
+    position: relative;
+    min-height: 320px;
+    padding: 40px 40px 66px;
+    border-radius: 22px;
+    background: rgba(13, 21, 21, 0.46);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow:
+      0 20px 46px rgba(0, 0, 0, 0.3),
+      inset 0 1px 0 rgba(255, 255, 255, 0.03);
+    overflow: hidden;
+  }
+  
+  .title {
+    margin: 0;
+    max-width: 88%;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 40px;
+    line-height: 1.05;
+    letter-spacing: 0.03em;
+    font-weight: 500;
+    color: #43ffd2;
+    text-transform: uppercase;
+  }
+  
+  .list {
+    margin: 24px 0 0;
+    padding-left: 20px;
+  }
+  
+  .item {
+    margin-bottom: 10px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 23px;
+    line-height: 1.15;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  
+  .link {
+    position: absolute;
+    right: 40px;
+    bottom: 30px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #d978ac;
+    text-decoration: none;
+  }
+  
+  @media (max-width: 1180px) {
+    .card {
+      min-height: 280px;
+      padding: 34px 32px 58px;
+    }
+
+    .title {
+      font-size: 34px;
+    }
+  
+    .item {
+      font-size: 20px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .card {
+      min-height: auto;
+      padding: 26px 22px 50px;
+      border-radius: 20px;
+    }
+  
+    .title {
+      font-size: 26px;
+    }
+  
+    .item {
+      font-size: 16px;
+    }
+  
+    .link {
+      right: 22px;
+      bottom: 18px;
+      font-size: 13px;
+    }
+  }

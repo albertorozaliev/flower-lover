@@ -1,0 +1,275 @@
+.howToOrderSection {
+    position: relative;
+    padding: 110px 0 120px;
+    background: #040b0b;
+    overflow: hidden;
+  }
+  
+  .container {
+    position: relative;
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+    min-height: 760px;
+  }
+  
+  .flowerImage {
+    position: absolute;
+    left: -28%;
+    top: 110px;
+    width: 520px;
+    max-width: none;
+    height: auto;
+    z-index: 1;
+    user-select: none;
+    pointer-events: none;
+  }
+  
+  .glowLeft {
+    position: absolute;
+    left: -80px;
+    top: 180px;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: rgba(211, 120, 172, 0.18);
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .glowBottom {
+    position: absolute;
+    right: 60px;
+    bottom: 20px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: rgba(67, 255, 210, 0.08);
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .content {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    column-gap: 74px;
+    align-items: start;
+  }
+  
+  .headingBlock {
+    padding-top: 6px;
+  }
+  
+  .title {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+    font-weight: 300;
+    font-size: clamp(64px, 7vw, 100px);
+    line-height: 0.9;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  
+  .stepsBlock {
+    position: relative;
+    padding-top: 200px;
+    padding-right: 70px;
+    min-height: 620px;
+  }
+  
+  .accentLine {
+    width: 58px;
+    height: 8px;
+    background: #d978ac;
+    margin-bottom: 48px;
+  }
+  
+  .stepsColumns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 96px;
+    align-items: start;
+  }
+  
+  .stepsColumn {
+    display: grid;
+    gap: 44px;
+  }
+  
+  .stepCard {
+    display: grid;
+    gap: 18px;
+  }
+  
+  .stepNumber {
+    margin: 0;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 34px;
+    line-height: 1;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #d978ac;
+  }
+  
+  .stepText {
+    margin: 0;
+    max-width: 320px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.35;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.92);
+  }
+  
+  .rightVerticalLine {
+    position: absolute;
+    top: 258px;
+    right: 0;
+    width: 1px;
+    height: 430px;
+    background: rgba(217, 120, 172, 0.9);
+  }
+  
+  .signature {
+    position: absolute;
+    right: 30px;
+    bottom: 26px;
+    font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+    font-size: 44px;
+    line-height: 0.8;
+    color: rgba(67, 255, 210, 0.22);
+    text-align: right;
+    transform: rotate(-9deg);
+    pointer-events: none;
+  }
+  
+  @media (max-width: 1180px) {
+    .container {
+      width: min(1240px, calc(100% - 36px));
+      min-height: 700px;
+    }
+  
+    .flowerImage {
+      left: -30%;
+      width: 450px;
+      top: 140px;
+    }
+  
+    .content {
+      grid-template-columns: 260px 1fr;
+      column-gap: 52px;
+    }
+  
+    .stepsColumns {
+      column-gap: 56px;
+    }
+  
+    .stepNumber {
+      font-size: 28px;
+    }
+  
+    .stepText {
+      font-size: 17px;
+      max-width: 100%;
+    }
+  
+    .rightVerticalLine {
+      height: 380px;
+    }
+  }
+  
+  @media (max-width: 920px) {
+    .howToOrderSection {
+      padding: 90px 0 90px;
+    }
+  
+    .container {
+      min-height: auto;
+    }
+  
+    .flowerImage {
+      left: -22%;
+      top: 80px;
+      width: 360px;
+      opacity: 0.85;
+    }
+  
+    .content {
+      grid-template-columns: 1fr;
+      row-gap: 42px;
+    }
+  
+    .stepsBlock {
+      padding-top: 0;
+      padding-right: 0;
+      min-height: auto;
+    }
+  
+    .stepsColumns {
+      grid-template-columns: 1fr;
+      row-gap: 34px;
+    }
+  
+    .stepsColumn {
+      gap: 34px;
+    }
+  
+    .rightVerticalLine {
+      display: none;
+    }
+  
+    .signature {
+      position: relative;
+      right: auto;
+      bottom: auto;
+      margin-top: 40px;
+      justify-self: end;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .container {
+      width: calc(100% - 24px);
+    }
+  
+    .flowerImage {
+      left: -38%;
+      top: 120px;
+      width: 320px;
+    }
+  
+    .title {
+      font-size: clamp(48px, 12vw, 72px);
+    }
+  
+    .accentLine {
+      width: 46px;
+      height: 6px;
+      margin-bottom: 34px;
+    }
+  
+    .stepCard {
+      gap: 14px;
+    }
+  
+    .stepNumber {
+      font-size: 24px;
+    }
+  
+    .stepText {
+      font-size: 15px;
+      line-height: 1.4;
+    }
+  
+    .signature {
+      font-size: 34px;
+    }
+  }

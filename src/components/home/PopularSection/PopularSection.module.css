@@ -1,0 +1,267 @@
+.popularSection {
+    position: relative;
+    padding: 70px 0 130px;
+    background:
+      radial-gradient(circle at 28% 78%, rgba(211, 48, 120, 0.2), transparent 24%),
+      radial-gradient(circle at 18% 74%, rgba(67, 255, 210, 0.18), transparent 22%),
+      #040b0b;
+    overflow: hidden;
+  }
+  
+  .container {
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+    position: relative;
+  }
+  
+  .header {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .title {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+    font-weight: 300;
+    font-size: clamp(62px, 8vw, 100px);
+    line-height: 0.9;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+  
+  .subtitle {
+    margin: 20px 0 0;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 22px;
+    line-height: 1.3;
+    color: rgba(255, 255, 255, 0.86);
+    text-align: center;
+  }
+  
+  .cardsArea {
+    position: relative;
+    margin-top: 56px;
+    min-height: 720px;
+  }
+  
+  .decorImage {
+    position: absolute;
+    top: -180px;
+    right: -60px;
+    width: 760px;
+    max-width: 62%;
+    height: auto;
+    z-index: 0;
+    pointer-events: none;
+    user-select: none;
+  }
+  
+  .cards {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    align-items: start;
+  }
+  
+  .arrow {
+    position: absolute;
+    top: 230px;
+    z-index: 3;
+    width: 82px;
+    height: 22px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+  }
+  
+  .arrow span {
+    position: absolute;
+    inset: 0;
+  }
+  
+  .arrow span::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    width: 64px;
+    height: 2px;
+    background: #43ffd2;
+  }
+  
+  .arrow span::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-top: 2px solid #43ffd2;
+    border-right: 2px solid #43ffd2;
+  }
+  
+  .arrowLeft {
+    left: -96px;
+  }
+  
+  .arrowLeft span::before {
+    left: 12px;
+  }
+  
+  .arrowLeft span::after {
+    left: 0;
+    transform: rotate(-135deg);
+  }
+  
+  .arrowRight {
+    right: -96px;
+  }
+  
+  .arrowRight span::before {
+    right: 12px;
+  }
+  
+  .arrowRight span::after {
+    right: 0;
+    transform: rotate(45deg);
+  }
+  
+  .catalogLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 38px;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #d978ac;
+    text-decoration: none;
+  }
+  
+  .catalogArrow {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 10px;
+  }
+  
+  .catalogArrow::before {
+    content: '';
+    position: absolute;
+    top: 4px;
+    left: 0;
+    width: 32px;
+    height: 2px;
+    background: currentColor;
+  }
+  
+  .catalogArrow::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    transform: rotate(45deg);
+  }
+  
+  @media (max-width: 1400px) {
+    .arrowLeft {
+      left: -20px;
+    }
+  
+    .arrowRight {
+      right: -20px;
+    }
+  }
+  
+  @media (max-width: 1180px) {
+    .container {
+      width: min(1240px, calc(100% - 36px));
+    }
+  
+    .cards {
+      gap: 20px;
+    }
+  
+    .decorImage {
+      top: -110px;
+      right: -10px;
+      width: 620px;
+      max-width: 56%;
+    }
+  
+    .subtitle {
+      font-size: 18px;
+    }
+  
+    .arrow {
+      top: 210px;
+    }
+  }
+  
+  @media (max-width: 920px) {
+    .popularSection {
+      padding: 60px 0 100px;
+    }
+  
+    .cardsArea {
+      min-height: auto;
+    }
+  
+    .cards {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+  
+    .decorImage {
+      top: 20px;
+      right: 0;
+      width: 100%;
+      max-width: 100%;
+      opacity: 0.25;
+    }
+  
+    .arrow {
+      display: none;
+    }
+  
+    .catalogLink {
+      margin-top: 28px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .container {
+      width: calc(100% - 24px);
+    }
+  
+    .title {
+      font-size: clamp(46px, 12vw, 72px);
+      line-height: 0.95;
+    }
+  
+    .subtitle {
+      font-size: 16px;
+    }
+  
+    .cardsArea {
+      margin-top: 36px;
+    }
+  
+    .catalogLink {
+      font-size: 14px;
+    }
+  }
